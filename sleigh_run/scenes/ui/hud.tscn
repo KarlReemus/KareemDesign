@@ -1,11 +1,12 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://cd65cd2x8vmxv"]
 
-[ext_resource type="Script" path="res://scenes/ui/hud.gd" id="1_hud"]
+[ext_resource type="Script" uid="uid://1xf3knbctquw" path="res://scenes/ui/hud.gd" id="1_hud"]
+[ext_resource type="FontFile" uid="uid://dsgkh1wiffrur" path="res://scenes/ui/Arial Rounded Bold.ttf" id="2_hqnrr"]
 
-[node name="Hud" type="CanvasLayer"]
+[node name="Hud" type="CanvasLayer" unique_id=262072501]
 script = ExtResource("1_hud")
 
-[node name="Root" type="Control" parent="."]
+[node name="Root" type="Control" parent="." unique_id=247347484]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -15,7 +16,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="ScoreLabel" type="Label" parent="Root"]
+[node name="ScoreLabel" type="Label" parent="Root" unique_id=848664128]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 5
@@ -28,11 +29,12 @@ offset_bottom = 70.0
 grow_horizontal = 2
 theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.2, 1)
 theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_hqnrr")
 theme_override_font_sizes/font_size = 48
 text = "0"
 horizontal_alignment = 1
 
-[node name="MultLabel" type="Label" parent="Root"]
+[node name="MultLabel" type="Label" parent="Root" unique_id=954875891]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 5
@@ -49,7 +51,7 @@ theme_override_constants/outline_size = 10
 theme_override_font_sizes/font_size = 40
 horizontal_alignment = 1
 
-[node name="PresentsLabel" type="Label" parent="Root"]
+[node name="PresentsLabel" type="Label" parent="Root" unique_id=1015305304]
 unique_name_in_owner = true
 layout_mode = 1
 offset_left = 24.0
@@ -58,5 +60,28 @@ offset_right = 320.0
 offset_bottom = 60.0
 theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.2, 1)
 theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_hqnrr")
 theme_override_font_sizes/font_size = 30
 text = "Presents 0/10"
+
+[node name="ReindeerLabel" type="Label" parent="Root" unique_id=469754430]
+visible = false
+layout_mode = 1
+offset_left = 24.0
+offset_top = 58.0
+offset_right = 320.0
+offset_bottom = 102.0
+theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.2, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 30
+
+[node name="LaserLabel" type="Label" parent="Root" unique_id=1158761657]
+layout_mode = 1
+offset_left = 24.0
+offset_top = 100.0
+offset_right = 320.0
+offset_bottom = 144.0
+theme_override_colors/font_color = Color(1, 0.35, 0.45, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.07, 0.2, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 30

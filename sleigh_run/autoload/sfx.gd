@@ -3,7 +3,7 @@ extends Node
 var sounds := {}
 
 func _ready() -> void:
-	for n in ["pickup", "drop", "deliver", "crash"]:
+	for n in ["pickup", "drop", "deliver", "crash", "laser", "zap", "fall"]:
 		for ext in ["wav", "ogg"]:
 			var p := "res://assets/audio/sfx/%s.%s" % [n, ext]
 			if ResourceLoader.exists(p):
@@ -20,3 +20,4 @@ func play(sound_name: String, pitch := 1.0) -> void:
 	add_child(pl)
 	pl.finished.connect(pl.queue_free)
 	pl.play()
+	
