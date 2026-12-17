@@ -1,0 +1,8 @@
+res://resources/bong_frames.tres::1a384148a4b3a79127f6d82e50eab2a4::1797387993::res://.godot/exported/133200997/export-ede1ced6934cb52d5c9bf70429614edc-bong_frames.res
+res://scenes/enemies/guard.tscn::abdc3cc3d4fd621a8b03a3c34245ec1e::1797387993::res://.godot/exported/133200997/export-bab6a456d3b060d65438bab34100c605-guard.scn
+res://scenes/player/player.tscn::180f64647830a4c621b77847df678c42::1797387993::res://.godot/exported/133200997/export-c2c62cb8c73458cd122faf659769dc80-player.scn
+res://scenes/projectiles/smoke_puff.tscn::dd2bcc041b84021ef4df620886c24e9a::1797387993::res://.godot/exported/133200997/export-1a72b9d9f9a5f128ada54942ea733a7d-smoke_puff.scn
+res://scenes/ui/hud.tscn::dcd3344270f48d8429b29fd6f9cd46cf::1797524614::res://.godot/exported/133200997/export-f26fe175837e58804f1c48b99041ac16-hud.scn
+res://scenes/ui/start_screen.tscn::1f1c53d2e2ef4424302e4ac73ad242a6::1797387993::res://.godot/exported/133200997/export-ca28c25824d7b8df70f19a6f2082f20f-start_screen.scn
+res://scenes/ui/touch_controls.tscn::f25d0441c86d1af83dcbb510058551d9::1797387993::res://.godot/exported/133200997/export-f5e841e06826140c3bf6142c33379ad9-touch_controls.scn
+res://scenes/main.tscn::1b079f555a16f70a6753b1917bb2d50c::1797387993::res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn

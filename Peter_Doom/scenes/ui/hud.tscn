@@ -1,0 +1,67 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://resources/bong_frames.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/sprites/weapon/bong_chamber_mask.png" id="3"]
+[ext_resource type="Shader" path="res://shaders/bong_smoke.gdshader" id="4"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/smoke_cloud.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/smoke_puff.png" id="6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1"]
+shader = ExtResource("4")
+shader_parameter/smoke_tex = ExtResource("5")
+shader_parameter/fill = 0.0
+shader_parameter/chamber_y = Vector2(0.231, 0.951)
+shader_parameter/density = 0.85
+shader_parameter/smoke_color = Color(0.93, 0.94, 0.97, 1)
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1")
+tex_puff = ExtResource("6")
+
+[node name="WeaponRoot" type="Node2D" parent="."]
+
+[node name="Weapon" type="AnimatedSprite2D" parent="WeaponRoot"]
+texture_filter = 2
+sprite_frames = ExtResource("2")
+animation = &"idle"
+centered = false
+
+[node name="SmokeFill" type="Sprite2D" parent="WeaponRoot"]
+texture_filter = 2
+material = SubResource("ShaderMaterial_1")
+texture = ExtResource("3")
+centered = false
+
+[node name="CrosshairH" type="ColorRect" parent="."]
+mouse_filter = 2
+color = Color(1, 1, 1, 0.85)
+
+[node name="CrosshairV" type="ColorRect" parent="."]
+mouse_filter = 2
+color = Color(1, 1, 1, 0.85)
+
+[node name="ChargeBar" type="ProgressBar" parent="."]
+mouse_filter = 2
+
+[node name="HealthLabel" type="Label" parent="."]
+
+[node name="StatusLabel" type="Label" parent="."]
+
+[node name="HintLabel" type="Label" parent="."]
+
+[node name="KillMessage" type="Label" parent="."]
+visible = false
+mouse_filter = 2
+
+[node name="DamageFlash" type="ColorRect" parent="."]
+mouse_filter = 2
+color = Color(0.8, 0, 0, 0)
+
+[node name="EndOverlay" type="ColorRect" parent="."]
+visible = false
+mouse_filter = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="EndLabel" type="Label" parent="EndOverlay"]
+layout_mode = 0
