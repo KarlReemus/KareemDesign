@@ -1,14 +1,16 @@
 3e2cc9f74922c2592e3236b3f5b5179c
-::res://::1797525951
-export_presets.cfg::TextFile::-1::1797524512::0::1::::<><><>0<>0<><>::
+::res://::1797527548
+export_presets.cfg::TextFile::-1::1797526043::0::1::::<><><>0<>0<><>::
 icon.svg::CompressedTexture2D::7415508206967803846::1797387993::1797525832::1::::<><><>0<>0<>906f3ff520f1dd6dd2af8b143024f651<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+index.apple-touch-icon.png::CompressedTexture2D::5670874750046449004::1797526045::1797526119::1::::<><><>0<>0<>91c0ec7ea10ddfc40ca82114cda16b9d<>res://.godot/imported/index.apple-touch-icon.png-8085a11cc297d91deb55511843765958.ctex::
+index.icon.png::CompressedTexture2D::5635214577297837062::1797526045::1797526119::1::::<><><>0<>0<>68c2c571278b99cadbd4b2de8ca83f8a<>res://.godot/imported/index.icon.png-5665fad188e88d1e882500a4376bfe02.ctex::
+index.png::CompressedTexture2D::100942137170249413::1797526045::1797526119::1::::<><><>0<>0<>37601a1acb6af5a1fb4822cb1509a22a<>res://.godot/imported/index.png-5122033cac747157decad52589e2295c.ctex::
 README.md::TextFile::-1::1797525399::0::1::::<><><>0<>0<><>::
 ::res://assets/::1797525956
 ::res://assets/audio/::1797525956
-::res://assets/audio/music/::1797525959
-gameplay.ogg::AudioStreamOggVorbis::4364213657602943529::1797387993::1797525832::1::::<><><>0<>0<>5b1c18cc2a7ff800e5328932ac358e5d<>res://.godot/imported/gameplay.ogg-a11529bd057539971e26d56ecc5d7be7.oggvorbisstr::
-Happy birthday Peter!.ogg::AudioStreamOggVorbis::4225065632620721681::1797390968::1797525971::1::::<><><>0<>0<>42693c162dd46f6276ab620f99b65d65<>res://.godot/imported/Happy birthday Peter!.ogg-d16865d8c0f62c368bb4f975db566984.oggvorbisstr::
-::res://assets/audio/sfx/::1797525832
+::res://assets/audio/music/::1797527542
+gameplay.ogg::AudioStreamOggVorbis::4905086299192806400::1797390968::1797527549::1::::<><><>0<>0<>e02ddd9fa4aff5e7552904ecaf8936d1<>res://.godot/imported/gameplay.ogg-a11529bd057539971e26d56ecc5d7be7.oggvorbisstr::
+::res://assets/audio/sfx/::1797527521
 bubble_loop.wav::AudioStreamWAV::2951954939983125378::1797387993::1797525832::1::::<><><>0<>0<>e997e85978883100698e587739f702c7<>res://.godot/imported/bubble_loop.wav-56601c5f6b8fbbae7b76a196a7f1ff53.sample::
 coal_loop.wav::AudioStreamWAV::4273583986149303518::1797387993::1797525832::1::::<><><>0<>0<>647173ed666a4420a8438594861f29a3<>res://.godot/imported/coal_loop.wav-3babfa667c2ccc11f57a8c20f3a044ba.sample::
 empty.wav::AudioStreamWAV::9144894781356677666::1797387993::1797525832::1::::<><><>0<>0<>97ffbef5e0baa1166e26994b689f33ff<>res://.godot/imported/empty.wav-1af13ba60005aabdab766ae33d967a6a.sample::
@@ -23,10 +25,10 @@ lose.wav::AudioStreamWAV::7735599098658604574::1797387993::1797525832::1::::<><>
 msg_blazed.wav::AudioStreamWAV::6428872719292639774::1797524494::1797525832::1::::<><><>0<>0<>4d07c501c375eefab41aecfc329b066b<>res://.godot/imported/msg_blazed.wav-3fb3098df558ebcc9d87d556e2e45ac5.sample::
 msg_chill.wav::AudioStreamWAV::4587614566895183056::1797524494::1797525832::1::::<><><>0<>0<>bafbeba28259bb1df582bd0f84c58e24<>res://.godot/imported/msg_chill.wav-f553c3f02535098ef5dfa7992deb58e1.sample::
 msg_cloud.wav::AudioStreamWAV::3906653110449762914::1797524494::1797525832::1::::<><><>0<>0<>413b4bc3ef457c6818588465c58a7149<>res://.godot/imported/msg_cloud.wav-c549d3a6504f360f99601ad89a9456c0.sample::
-msg_double.wav::AudioStreamWAV::7715621862289525352::1797524494::1797525832::1::::<><><>0<>0<>eb7036897802cb9b90f94d78e2d994f3<>res://.godot/imported/msg_double.wav-1d9c4fd80bb243add32f87615616ad84.sample::
+msg_double.wav::AudioStreamWAV::7715621862289525352::1797527493::1797527549::1::::<><><>0<>0<>eb7036897802cb9b90f94d78e2d994f3<>res://.godot/imported/msg_double.wav-1d9c4fd80bb243add32f87615616ad84.sample::
 msg_smoked.wav::AudioStreamWAV::7384899643043334075::1797524494::1797525832::1::::<><><>0<>0<>a072ec32cb479bc03fe2e6f55edf238f<>res://.godot/imported/msg_smoked.wav-9ea7b63f584f42ddf89e552f40a80bf7.sample::
 msg_stoned.wav::AudioStreamWAV::979574523130981486::1797524494::1797525832::1::::<><><>0<>0<>7ac112fca7e80d8a263c19ed4b356144<>res://.godot/imported/msg_stoned.wav-c2c0cff2004ae88eaa7b111c6d37ee19.sample::
-msg_triple.wav::AudioStreamWAV::7703519800578813763::1797524494::1797525832::1::::<><><>0<>0<>5668fb6f9dfac0a28f5bb8741490712c<>res://.godot/imported/msg_triple.wav-891dfe849923ed38a137f4584398f673.sample::
+msg_triple.wav::AudioStreamWAV::7703519800578813763::1797527504::1797527549::1::::<><><>0<>0<>5668fb6f9dfac0a28f5bb8741490712c<>res://.godot/imported/msg_triple.wav-891dfe849923ed38a137f4584398f673.sample::
 player_cough.wav::AudioStreamWAV::2903923296375695745::1797387993::1797525832::1::::<><><>0<>0<>47cc9220914160f349d8e9567d98e9ed<>res://.godot/imported/player_cough.wav-bdf61070d0c40b3eb6f65f6aee713da7.sample::
 player_hurt.wav::AudioStreamWAV::5806189132364105891::1797387993::1797525832::1::::<><><>0<>0<>e20ba013635a647458fe13f7bd02369d<>res://.godot/imported/player_hurt.wav-aa917e30958284f090c9ff04a67786f2.sample::
 win.wav::AudioStreamWAV::4754476274958219980::1797387993::1797525832::1::::<><><>0<>0<>6772f32fc8f6e6ec29e969bc55f7652e<>res://.godot/imported/win.wav-65555b53ffb9a8842e57279816be2aa0.sample::
